@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Orbitron', sans-serif;
+    background: #121212 url("Calculadora.png.jpg") no-repeat center center;
+    background-size: cover;
+    margin: 0;
+}
+
+.calculadora {
+    background: rgba(28, 28, 28, 0.9);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.7);
+    width: 320px;
+}
+
+#resultado {
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-align: right;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(18, 18, 18, 0.95);
+    color: #fff;
+    box-sizing: border-box; /* Garante que o padding não aumente a largura */
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.botoes button {
+    height: 70px;
+    font-size: 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #2c2c2c;
+    color: #fff;
+    box-shadow: 0 5px #111;
+}
+
+.botoes button:hover {
+    background: #3a3a3a;
+    transform: translateY(-2px);
+    box-shadow: 0 7px #111;
+}
+
+.botoes button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px #111;
+}
+
+.operacao {
+    background: #ff4500 !important;
+    box-shadow: 0 5px #c03b00 !important;
+}
+
+.operacao:hover {
+    background: #ff5e22 !important;
+}
+
+.igual {
+    background: #0a84ff !important;
+    grid-column: span 2;
+    box-shadow: 0 5px #0064c8 !important;
+}
+
+.limpar {
+    background: #ff3b30 !important;
+    grid-column: span 2;
+    box-shadow: 0 5px #c12a20 !important;
+}
+.botoes button:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px #111;
+}
